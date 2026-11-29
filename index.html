@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21152f">
+  <meta name="description" content="A little birthday surprise, made with love for Palak.">
+  <title>For Palak, with love · Birthday surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow page-glow--one" aria-hidden="true"></div>
+  <div class="page-glow page-glow--two" aria-hidden="true"></div>
+  <canvas class="confetti-canvas" id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- The welcome card is the entry point to the surprise. -->
+  <section class="welcome-screen" id="welcome-screen" aria-labelledby="welcome-title">
+    <div class="welcome-stars" aria-hidden="true">
+      <span>✦</span><span>✧</span><span>·</span><span>✦</span><span>·</span>
+    </div>
+    <div class="welcome-card">
+      <p class="eyebrow">A little something, just for you</p>
+      <p class="welcome-greeting">Hey Palak! <span aria-hidden="true">❤️</span></p>
+      <h1 id="welcome-title">Someone special<br>has a birthday today.</h1>
+      <p class="welcome-copy">I have prepared something special just for you.</p>
+      <div class="gift-illustration" aria-hidden="true">
+        <span class="gift-spark gift-spark--one">✦</span>
+        <span class="gift-spark gift-spark--two">✧</span>
+        <div class="welcome-gift">
+          <div class="welcome-gift__lid"><i></i></div>
+          <div class="welcome-gift__box"><i></i></div>
+          <div class="welcome-gift__bow"></div>
+        </div>
+      </div>
+      <button class="button button--primary welcome-button" id="open-surprise" type="button">
+        Open your surprise <span aria-hidden="true">🎁</span>
+      </button>
+      <p class="welcome-footnote">Made with love, and a little bit of magic</p>
+    </div>
+  </section>
+
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="For Palak, back to top">
+      <span class="wordmark__heart" aria-hidden="true">♡</span>
+      <span>for <b>Palak</b></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#letter">A little letter</a>
+      <a href="#memories">Our memories</a>
+      <a href="#surprise">One last thing</a>
+    </nav>
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Play birthday music" aria-pressed="false">
+      <span class="music-toggle__icon" aria-hidden="true">♫</span>
+      <span class="music-toggle__label">Music off</span>
+    </button>
+    <audio id="birthday-audio" src="music/birthday.mp3" preload="none" loop></audio>
+  </header>
+
+  <main id="top">
+    <section class="celebration section-shell" id="celebration" aria-labelledby="birthday-title">
+      <div class="celebration-orbit celebration-orbit--one" aria-hidden="true"></div>
+      <div class="celebration-orbit celebration-orbit--two" aria-hidden="true"></div>
+      <div class="balloon balloon--pink" aria-hidden="true"><span></span></div>
+      <div class="balloon balloon--lilac" aria-hidden="true"><span></span></div>
+      <div class="balloon balloon--peach" aria-hidden="true"><span></span></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Today is all about you <span class="eyebrow-line"></span></p>
+        <h1 id="birthday-title">Happy Birthday,<br><em>Palak!</em> <span class="cake-emoji" aria-hidden="true">🎂</span></h1>
+        <p class="hero-subtitle">A whole day to celebrate the wonderful person<br class="desktop-break"> who makes life a little brighter.</p>
+        <button class="button button--soft" id="celebrate-button" type="button">
+          Make it sparkle <span aria-hidden="true">✦</span>
+        </button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-halo"></div>
+        <div class="hero-cake">
+          <div class="cake-candle"><span class="candle-flame"></span></div>
+          <div class="cake-top"><span class="icing-drip drip-one"></span><span class="icing-drip drip-two"></span><span class="icing-drip drip-three"></span></div>
+          <div class="cake-layer cake-layer--top"></div>
+          <div class="cake-layer cake-layer--bottom"></div>
+          <div class="cake-plate"></div>
+          <span class="cake-berry berry-one"></span><span class="cake-berry berry-two"></span><span class="cake-berry berry-three"></span>
+        </div>
+        <span class="hero-heart hero-heart--one">♡</span>
+        <span class="hero-heart hero-heart--two">♡</span>
+        <span class="hero-heart hero-heart--three">✦</span>
+      </div>
+      <a class="scroll-cue" href="#letter"><span>Scroll for your little surprise</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <section class="letter-section section-shell section-padding" id="letter" aria-labelledby="letter-title">
+      <div class="section-kicker">A note from my heart</div>
+      <article class="letter-card reveal-on-scroll">
+        <div class="letter-decoration letter-decoration--top" aria-hidden="true">✿</div>
+        <div class="letter-decoration letter-decoration--bottom" aria-hidden="true">✧</div>
+        <p class="letter-date">For your very special day</p>
+        <h2 id="letter-title">Dear Palak <span aria-hidden="true">❤️</span></h2>
+        <div class="letter-copy">
+          <p>Somehow, the best memories are the ones that happen when we’re simply being ourselves — laughing at the silliest things, talking about everything and nothing, and making an ordinary day feel like our own little adventure.</p>
+          <p>I feel so lucky to have you in my life. Your kindness, your bright heart, and the way you show up for the people you love mean more than I can put into words. Thank you for being exactly who you are, and for making my world warmer just by being in it.</p>
+          <p>Today, I hope you feel every bit as celebrated and loved as you deserve. May this next year bring you big reasons to smile, beautiful surprises, brave new dreams, and all the happiness your heart can hold.</p>
+        </div>
+        <p class="letter-signoff">With lots of love,<br><span>Palak! <span aria-hidden="true">❤️</span></span></p>
+      </article>
+    </section>
+
+    <section class="memories-section section-shell section-padding" id="memories" aria-labelledby="memories-title">
+      <div class="section-heading reveal-on-scroll">
+        <div class="section-kicker">Little moments, big feelings</div>
+        <h2 id="memories-title">Our beautiful <em>memories</em></h2>
+        <p>Every ordinary moment with you turns into a favorite.</p>
+      </div>
+      <div class="memory-grid">
+        <figure class="polaroid polaroid--tilt-left reveal-on-scroll">
+          <div class="polaroid__photo"><img src="images/p1.jpeg" alt="Decorative placeholder artwork — replace with a favorite photo of you and Palak" loading="lazy"></div>
+          <figcaption><span>the little things</span><i aria-hidden="true">♡</i></figcaption>
+        </figure>
+        <figure class="polaroid polaroid--tilt-right reveal-on-scroll">
+          <div class="polaroid__photo"><img src="images/p2.jpeg" alt="Decorative placeholder artwork — replace with a favorite photo of you and Palak" loading="lazy"></div>
+          <figcaption><span>laughing till it hurts</span><i aria-hidden="true">♡</i></figcaption>
+        </figure>
+        <figure class="polaroid polaroid--tilt-left reveal-on-scroll">
+          <div class="polaroid__photo"><img src="images/p3.jpeg" alt="Decorative placeholder artwork — replace with a favorite photo of you and Palak" loading="lazy"></div>
+          <figcaption><span>our kind of magic</span><i aria-hidden="true">♡</i></figcaption>
+        </figure>
+        <figure class="polaroid polaroid--tilt-right reveal-on-scroll">
+          <div class="polaroid__photo"><img src="images/p4.jpeg" alt="Decorative placeholder artwork — replace with a favorite photo of you and Palak" loading="lazy"></div>
+          <figcaption><span>always my person</span><i aria-hidden="true">♡</i></figcaption>
+        </figure>
+      </div>
+      </div>
+      <div class="memory-grid">
+        <figure class="polaroid polaroid--tilt-left reveal-on-scroll">
+          <div class="polaroid__photo"><img src="images/p5.jpeg" alt="Decorative placeholder artwork — replace with a favorite photo of you and Palak" loading="lazy"></div>
+          <figcaption><span>My forever favourite human❤️</span><i aria-hidden="true">♡</i></figcaption>
+        </figure>
+        <figure class="polaroid polaroid--tilt-right reveal-on-scroll">
+          <div class="polaroid__photo"><img src="images/p6.jpg" alt="Decorative placeholder artwork — replace with a favorite photo of you and Palak" loading="lazy"></div>
+          <figcaption><span>Forever grateful for you</span><i aria-hidden="true">♡</i></figcaption>
+        </figure>
+        <figure class="polaroid polaroid--tilt-left reveal-on-scroll">
+          <div class="polaroid__photo"><img src="images/p7.jpg" alt="Decorative placeholder artwork — replace with a favorite photo of you and Palak" loading="lazy"></div>
+          <figcaption><span>A bond I'll always cherish🥰 y</span><i aria-hidden="true">♡</i></figcaption>
+        </figure>
+        <figure class="polaroid polaroid--tilt-right reveal-on-scroll">
+          <div class="polaroid__photo"><img src="images/p8.jpg" alt="Decorative placeholder artwork — replace with a favorite photo of you and Palak" loading="lazy"></div>
+          <figcaption><span>My unpaid therapist😂❤️</span><i aria-hidden="true">♡</i></figcaption>
+        </figure>
+      </div>
+      <p class="gallery-hint"><span aria-hidden="true">✦</span> These little frames are waiting for your favorite photos.</p>
+    </section>
+
+    <section class="gift-section section-shell section-padding" id="gift" aria-labelledby="gift-title">
+      <div class="gift-copy reveal-on-scroll">
+        <div class="section-kicker">A tiny gift, with a big feeling</div>
+        <h2 id="gift-title">There’s one more<br><em>thing for you.</em></h2>
+        <p>Go on, open it. I promise it comes with a lot of love.</p>
+      </div>
+      <div class="gift-interactive reveal-on-scroll">
+        <button class="interactive-gift" id="interactive-gift" type="button" aria-label="Open your birthday gift" aria-expanded="false">
+          <span class="gift-glow"></span>
+          <span class="gift-lid"><i></i></span>
+          <span class="gift-box"><i></i></span>
+          <span class="gift-ribbon gift-ribbon--vertical"></span>
+          <span class="gift-ribbon gift-ribbon--horizontal"></span>
+          <span class="gift-bow gift-bow--left"></span>
+          <span class="gift-bow gift-bow--right"></span>
+          <span class="gift-bow__knot"></span>
+        </button>
+        <p class="gift-tap-hint" id="gift-hint">Tap the gift to open it <span aria-hidden="true">↗</span></p>
+        <p class="gift-reveal-message" id="gift-message" hidden>Palak, you are one of the most special people in my life. Never stop smiling! <span aria-hidden="true">❤️</span></p>
+      </div>
+    </section>
+
+    <section class="wish-section section-shell section-padding" id="wish" aria-labelledby="wish-title">
+      <div class="wish-card reveal-on-scroll">
+        <div class="wish-copy">
+          <div class="section-kicker">Close your eyes and make a wish</div>
+          <h2 id="wish-title">A little birthday<br><em>wish for you.</em></h2>
+          <p>Make it a good one. This moment is yours.</p>
+          <button class="button button--primary" id="wish-button" type="button">
+            Make a wish <span aria-hidden="true">✨</span>
+          </button>
+          <p class="wish-message" id="wish-message" role="status" hidden>May all your dreams come true, Palak! <span aria-hidden="true">💗</span></p>
+        </div>
+        <div class="wish-cake-wrap" aria-label="Birthday cake with candles">
+          <div class="wish-sparkles" aria-hidden="true"><span>✦</span><span>·</span><span>✧</span><span>·</span></div>
+          <div class="wish-cake">
+            <div class="wish-candles" aria-hidden="true">
+              <span class="wish-candle candle-a"><i></i></span>
+              <span class="wish-candle candle-b"><i></i></span>
+              <span class="wish-candle candle-c"><i></i></span>
+            </div>
+            <div class="wish-icing"></div>
+            <div class="wish-cake-layer wish-cake-layer--top"></div>
+            <div class="wish-cake-layer wish-cake-layer--bottom"></div>
+            <div class="wish-cake-plate"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section section-shell section-padding" id="surprise" aria-labelledby="final-title">
+      <div class="final-card reveal-on-scroll">
+        <div class="final-ornament" aria-hidden="true">✧　♡　✧</div>
+        <div class="section-kicker">Saved the sweetest for last</div>
+        <h2 id="final-title">One last thing,<br><em>Palak...</em></h2>
+        <p>Because some things are just too important to leave unsaid.</p>
+        <button class="button button--primary" id="reveal-button" type="button" aria-haspopup="dialog">
+          Click to reveal <span aria-hidden="true">❤️</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with <span aria-label="love">❤️</span> especially for Palak</p>
+    <span class="footer-divider" aria-hidden="true">✦</span>
+    <p>Forever a special friendship.</p>
+  </footer>
+
+  <dialog class="final-dialog" id="final-dialog" aria-labelledby="final-message-title">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Close birthday message">×</button>
+    <div class="dialog-stars" aria-hidden="true">✦　·　✧　·　✦</div>
+    <div class="big-heart" aria-hidden="true">♡</div>
+    <p class="section-kicker">A little truth, from me to you</p>
+    <h2 id="final-message-title">Some people make life more beautiful just by being in it. You are one of them. Happy Birthday, Palak! Keep smiling, keep shining and always stay happy. <span aria-hidden="true">❤️</span></h2>
+    <p class="dialog-signoff">All my love, always.</p>
+  </dialog>
+
+  <p class="sr-only" id="music-status" role="status" aria-live="polite"></p>
+</body>
+</html>
